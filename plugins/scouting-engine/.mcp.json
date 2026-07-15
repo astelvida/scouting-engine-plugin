@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": ["-y", "@anthropic-ai/apify-mcp-server"],
+      "env": { "APIFY_TOKEN": "${user_config.APIFY_TOKEN}" }
+    }
+  }
+}

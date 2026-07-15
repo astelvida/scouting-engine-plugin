@@ -1,0 +1,18 @@
+{
+  "name": "scouting-engine-marketplace",
+  "owner": {
+    "name": "Sevda Anefi"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the scouting-engine plugin — Sevda Anefi's European AI scouting engine (thesis-driven, evidence-first, pre-consensus discovery).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "scouting-engine",
+      "source": "./plugins/scouting-engine",
+      "description": "European AI startup scouting engine — 3-layer signal architecture, 5 scanner agents, SSI v4.0 anchor-based scoring (GAO + VSRAI) with a decision matrix and three-state falsifier, dedup cascade, and the live Notion write chain (Sources/Evidence -> Signals -> Companies -> Scorecards -> Decisions).",
+      "version": "5.0.0"
+    }
+  ]
+}

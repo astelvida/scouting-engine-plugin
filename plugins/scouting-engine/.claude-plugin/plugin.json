@@ -1,0 +1,28 @@
+{
+  "name": "scouting-engine",
+  "version": "5.0.0",
+  "description": "Sevda Anefi's European AI scouting engine — 3-layer signal architecture (regulatory proximity, technical architecture, market timing) driven by 5 parallel scanner agents, SSI v4.0 anchor-based scoring across two theses (Governed Agentic Ops / GAO and Vertical System-of-Record AI / VSRAI) with evidence confidence separated from score, a three-state falsifier, and an explicit decision matrix, plus a dedup cascade and the full live Notion write chain (Sources/Evidence -> Signals -> Companies -> Scorecards -> Decisions). Scanners output unscored longlists; every write passes a human review gate; Scorecard history is append-only; outreach is drafted, never auto-sent.",
+  "author": {
+    "name": "Sevda Anefi"
+  },
+  "keywords": [
+    "european-ai",
+    "venture",
+    "scouting",
+    "dealflow",
+    "ssi-v4",
+    "gao",
+    "vsrai",
+    "eu-ai-act",
+    "regulated-ai",
+    "signals-over-stories"
+  ],
+  "userConfig": {
+    "APIFY_TOKEN": {
+      "type": "string",
+      "sensitive": true,
+      "title": "Apify API Token",
+      "description": "Personal API token from console.apify.com. Used by the bundled Apify MCP stdio server for scraping regulatory sandboxes, TED, CORDIS, GitHub, LinkedIn, and conference sources. Stored securely; never hardcode into .mcp.json."
+    }
+  }
+}
