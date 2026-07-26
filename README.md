@@ -1,4 +1,4 @@
-# scouting-engine-marketplace
+# scouting-engine-plugin
 
 A Claude Code / Cowork **plugin marketplace** repository owned by **Sevda Anefi**
 (github: `astelvida`). It hosts a single plugin: **`scouting-engine`** — a
@@ -35,10 +35,10 @@ Consolidated from `eu-ai-scout`, `scouting-automation`, and `scouting-os` on
 
 ### Cowork (claude.ai)
 
-Use **Add from a repository** and point it at this repo's GitHub URL once pushed:
+Use **Add from a repository** and point it at this repo's GitHub URL:
 
 ```
-https://github.com/astelvida/scouting-engine-marketplace
+https://github.com/astelvida/scouting-engine-plugin
 ```
 
 Then install the **scouting-engine** plugin from the marketplace listing.
@@ -46,12 +46,12 @@ Then install the **scouting-engine** plugin from the marketplace listing.
 ### Claude Code (CLI)
 
 ```bash
-claude plugin marketplace add astelvida/scouting-engine-marketplace
-claude plugin install scouting-engine@scouting-engine-marketplace
+claude plugin marketplace add astelvida/scouting-engine-plugin
+claude plugin install scouting-engine@scouting-engine-plugin
 ```
 
 (Or add by full URL:
-`claude plugin marketplace add https://github.com/astelvida/scouting-engine-marketplace`.)
+`claude plugin marketplace add https://github.com/astelvida/scouting-engine-plugin`.)
 
 ## Notes
 
